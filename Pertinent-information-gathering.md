@@ -27,7 +27,5 @@ Components used:-
 1. 18650 batteryx3
 1. Mini breadboard
 1. Jumper wire
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Ftechatronic.com%2Fwp-content%2Fuploads%2F2022%2F12%2FScreenshot-2022-12-30-at-11.46.10-AM-800x631.png&tbnid=hQPnmq85M6X_BM&vet=12ahUKEwi8-s3Inrr-AhUX-nMBHUIyBQQQMygFegUIARDUAQ..i&imgrefurl=https%3A%2F%2Ftechatronic.com%2Ffire-fighter-robot-using-arduino-fire-fighting-robot%2F&docid=L_hQiDs4SPUNvM&w=800&h=631&q=firefighter%20bot&hl=en-GB&ved=2ahUKEwi8-s3Inrr-AhUX-nMBHUIyBQQQMygFegUIARDUAQ)
-
-
+![firefighter bot]([](https://www.google.com/imgres?imgurl=https%3A%2F%2Ftechatronic.com%2Fwp-content%2Fuploads%2F2022%2F12%2FScreenshot-2022-12-30-at-11.46.10-AM-800x631.png&tbnid=hQPnmq85M6X_BM&vet=12ahUKEwi8-s3Inrr-AhUX-nMBHUIyBQQQMygFegUIARDUAQ..i&imgrefurl=https%3A%2F%2Ftechatronic.com%2Ffire-fighter-robot-using-arduino-fire-fighting-robot%2F&docid=L_hQiDs4SPUNvM&w=800&h=631&q=firefighter%20bot&hl=en-GB&ved=2ahUKEwi8-s3Inrr-AhUX-nMBHUIyBQQQMygFegUIARDUAQ))
 
