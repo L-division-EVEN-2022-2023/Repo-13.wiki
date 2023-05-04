@@ -3,7 +3,7 @@ Serial no.|       Subfunctions         |    Means 1    |    Means 2    |      Me
 ----------|----------------------------|---------------|---------------|------------------|-------------------|
 1.|Movement|2 wheels ![](https://circuitdigest.com/sites/default/files/projectimage_mic/Obstacle%20Avoiding-Robot-using-Arduino-and-Ultrasonic-Sensor.jpg) |3 wheels![](https://5.imimg.com/data5/JR/CQ/MJ/SELLER-13733791/rbt-500x500.png)| Tank wheels![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWHI_adV81pbSY8FZgmNA2eHAJbpztBjUfpagdRHSurQ7YBD5zrCZmkEwCqsh0BKr4Gpo&usqp=CAU)| 4 wheels![](https://m.media-amazon.com/images/I/71H0ZSz6H-L._SX342_.jpg)|
 2.|Power supply|AA batteries| Lead acid battery| Solar panel|
-3.|Sensing the object|IR sensor| Ultrasonic sensor|Proximity Sensor|Radar sensor|
+3.|Sensing the object|IR sensor![](https://5.imimg.com/data5/WA/GS/MY-5726208/delta-plc-repair-service-500x500.jpg)| Ultrasonic sensor![](https://5.imimg.com/data5/SELLER/Default/2022/9/GL/EG/TO/1968074/ultrasonic-sensor-500x500.jpg)|Proximity Sensor![](https://5.imimg.com/data5/IG/SP/RN/SELLER-10376421/proximity-sensor-500x500.jpg)|Radar sensor![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBR2WhnvuR24YDNLSuL6HoifeLi5p8FiLBLuYvgVbYb_vnvBm4NL-MM5fLHmbYar_DcRSHlDO4xfI&usqp=CAU&ec=48600112)|
 4.|Transmitting the data|Bluetooth|Wi-fi|Xbee module(zigbee)|Cellular transmission|
 5.|Storing the data|SD card|Cloud storage|Google drive||
 6.|Indication|Directonal LED|Buzzer|RGB LED|Status LED|
