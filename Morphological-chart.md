@@ -1,7 +1,7 @@
 ## Activity 3-Morphological chart
 Serial no.|       Subfunctions         |    Means 1    |    Means 2    |      Means 3     |      Means 4      |
 ----------|----------------------------|---------------|---------------|------------------|-------------------|
-1.|Movement|2 wheels ![](https://circuitdigest.com/sites/default/files/projectimage_mic/Obstacle%20Avoiding-Robot-using-Arduino-and-Ultrasonic-Sensor.jpg) |3 wheels![](https://5.imimg.com/data5/JR/CQ/MJ/SELLER-13733791/rbt-500x500.png)| Tank wheels| 4 wheels|
+1.|Movement|2 wheels ![](https://circuitdigest.com/sites/default/files/projectimage_mic/Obstacle%20Avoiding-Robot-using-Arduino-and-Ultrasonic-Sensor.jpg) |3 wheels![](https://5.imimg.com/data5/JR/CQ/MJ/SELLER-13733791/rbt-500x500.png)| Tank wheels![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWHI_adV81pbSY8FZgmNA2eHAJbpztBjUfpagdRHSurQ7YBD5zrCZmkEwCqsh0BKr4Gpo&usqp=CAU)| 4 wheels|
 2.|Power supply|AA batteries| Lead acid battery| Solar panel|
 3.|Sensing the object|IR sensor| Ultrasonic sensor|Proximity Sensor|Radar sensor|
 4.|Transmitting the data|Bluetooth|Wi-fi|Xbee module(zigbee)|Cellular transmission|
