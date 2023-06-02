@@ -1,4 +1,4 @@
-## 2D modelling of the parts
+#  2D modelling of the parts
 Chassis
 
 
@@ -23,7 +23,7 @@ Wheels
 
 
 
-##3D modelling of the parts
+# 3D modelling of the parts
 
 Chassis
 
@@ -52,7 +52,7 @@ Wheels
 
 
 
-##Flow Chart
+#Flow Chart
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/5c16e5d6-8169-4933-a39c-0d7db7ccb104)
 
@@ -89,7 +89,7 @@ Capturing unit
 
 
 
-##Bill Of Materials
+#Bill Of Materials
 |Sl.no| Part name| Name of the consumable| Specification |Qty |Fabrication process if needed|
 |-----|---------|-----------------------|-------------|---|-----------------------------|
 |1.|DC motor| off the shelf(OTS)component|100 rpm|4|-|
@@ -113,7 +113,7 @@ Capturing unit
 
 
 
-##Resource specification
+#Resource specification
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/afe49c67-e4b7-4008-bb6d-73b86818b47f)
 
