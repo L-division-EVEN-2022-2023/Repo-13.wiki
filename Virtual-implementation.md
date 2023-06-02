@@ -1,0 +1,122 @@
+## 2D modelling of the parts
+Chassis
+
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/131011401/c6d7c9c5-d07b-42a3-8e40-e7dd0f4b22a6)
+
+
+
+Servo motor case
+
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/131011401/8205dec9-ac61-4da3-97e8-a0448e5866ba)
+
+
+
+Wheels
+
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/131011401/fadf9cdd-2447-4adc-9216-5420d00c9f26)
+
+
+
+
+
+
+##3D modelling of the parts
+
+Chassis
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/29ededcc-24ed-43aa-b013-bae98f401930)
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/b3018e70-5578-4eb1-b53e-388e112f8c72)
+
+
+Belt drive
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/3ef13ba0-c2af-439d-b343-8486ea33985c)
+
+
+Servo motor case
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/21af8b02-9b7a-4a08-ad17-fff1e1866e84)
+
+
+Wheels
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/205d5fe1-988c-4ac5-ae12-25b326d94d09)
+
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/4059217e-c8ae-4bf9-9bc2-894af408f2ad)
+
+
+
+
+##Flow Chart
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/5c16e5d6-8169-4933-a39c-0d7db7ccb104)
+
+##Circuit Diagram
+
+Transmitting unit
+
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/64197484-fbf5-4c61-a949-e210874f90d3)
+
+
+Sensing unit
+
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/b539c5b0-d031-4d6b-a22e-9836641c1c5c)
+
+
+Moving unit
+
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/748f9489-30ef-48a3-b5ef-80fdc0862054)
+
+
+Capturing unit
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/f19b1ae7-cb25-416e-bf05-4faba6fcfeb1)
+
+
+
+
+
+
+
+
+
+
+##Bill Of Materials
+|Sl.no| Part name| Name of the consumable| Specification |Qty |Fabrication process if needed|
+|-----|---------|-----------------------|-------------|---|-----------------------------|
+|1.|DC motor| off the shelf(OTS)component|100 rpm|4|-|
+|2.|Relay module| off the shelf(OTS)component|2 channel|2|
+|3.|Micro controller|off the shelf(OTS)component|Arduino mega 2560|1|-|
+|4.|Bread board|off the shelf(OTS)component|800 wholes|1|-|
+|5.|Jumper wires|off the shelf(OTS)component|M-M and F-M|40 each|-|
+|6.|Ultrasonic sensor|off the shelf(OTS)component|HC-SR04 range 2 to 400cm|-|
+|7.|Lithium ion battery|off the shelf(OTS)component|3.7V|3|-|
+|8.|Bluetooth module|off the shelf(OTS)component|HC05|1|-|
+|9.|Micro SD card|off the shelf(OTS)component|-|1|-|
+|10.|Micro SD card module|off the shelf(OTS)component||1|-|
+|11.|ESP-32 camera|off the shelf(OTS)component|-|1|-|
+|12.|Servo motor|off the shelf(OTS)component|Sg90 micro servo motor|1|-|
+|13.|Wheels|off the shelf(OTS)component|2cm*7cm|4|-|
+|14.|Belt drive|off the shelf(OTS)component|Length 1m,2cm width,Rubber|-|-|
+|15.|Chassis|Acrylic sheet|30cm*30cm*1cm|-|Laser cutting and bending|
+|16.|Status LED|off the shelf(OTS)component|Green|1|-|
+|17.|Bolts and Nuts|off the shelf(OTS)component|-|25|-|
+|18.|Servo motor case| Acrylic sheet|-|1|Laser cutting|
+
+
+
+##Resource specification
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/afe49c67-e4b7-4008-bb6d-73b86818b47f)
+
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/5fc8142b-26f4-4a1d-a444-984102b045ac)
+
