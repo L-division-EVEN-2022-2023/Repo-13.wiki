@@ -1,19 +1,20 @@
 #  2D modelling of the parts
-Chassis
+### Chassis
 
 
-![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/131011401/c6d7c9c5-d07b-42a3-8e40-e7dd0f4b22a6)
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/8cfa05f4-eab4-42f9-9cdd-e152e7cc7d2b)
+
+
+### Servo motor case
+
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/07a33b66-528f-44c0-a075-aeab7a10fb0e)
 
 
 
-Servo motor case
 
 
-![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/131011401/8205dec9-ac61-4da3-97e8-a0448e5866ba)
-
-
-
-Wheels
+### Wheels
 
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/131011401/fadf9cdd-2447-4adc-9216-5420d00c9f26)
@@ -25,24 +26,25 @@ Wheels
 
 # 3D modelling of the parts
 
-Chassis
+### Chassis
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/29ededcc-24ed-43aa-b013-bae98f401930)
 
-![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/b3018e70-5578-4eb1-b53e-388e112f8c72)
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/4a833597-3369-4a39-be95-e32347eab295)
 
 
-Belt drive
+
+### Belt drive
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/3ef13ba0-c2af-439d-b343-8486ea33985c)
 
 
-Servo motor case
+### Servo motor case
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/21af8b02-9b7a-4a08-ad17-fff1e1866e84)
 
 
-Wheels
+### Wheels
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/205d5fe1-988c-4ac5-ae12-25b326d94d09)
 
@@ -53,30 +55,57 @@ Wheels
 
 
 # Flow Chart
+## Complete system flowchart
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/5c16e5d6-8169-4933-a39c-0d7db7ccb104)
 
+
+
+## Subsystem-wise flowchart
+### Moving unit
+
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/559f8c79-e807-4d8e-aa60-b03e7a24f03e)
+
+
+### Capturing unit
+
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/0c818802-dea8-4bbf-ad53-63e7a6309ff0)
+
+
+### Transmitting unit
+
+
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/93da5533-8941-46a0-9240-ad29aa351247)
+
+
+
+
+
+
 # Circuit Diagram
 
-Transmitting unit
+### Transmitting unit
 
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/64197484-fbf5-4c61-a949-e210874f90d3)
 
 
-Sensing unit
+### Sensing unit
 
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/b539c5b0-d031-4d6b-a22e-9836641c1c5c)
 
 
-Moving unit
+### Moving unit
 
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/748f9489-30ef-48a3-b5ef-80fdc0862054)
 
 
-Capturing unit
+### Capturing unit
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/f19b1ae7-cb25-416e-bf05-4faba6fcfeb1)
 
