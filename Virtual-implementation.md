@@ -174,8 +174,8 @@
 |15.|Chassis|Acrylic sheet|30cm*30cm*1cm|-|Laser cutting and bending|
 |16.|Status LED|off the shelf(OTS)component|Green|1|-|
 |17.|Bolts and Nuts|off the shelf(OTS)component|-|25|-|
-|18.|Servo motor case| Acrylic sheet|-|1|Laser cutting|
-
+|18.|Servo motor case| Foam sheet|-|1|Laser cutting|
+|19.|Camera case| Foam sheet | - |1|Laser cutting| 
 
 
 # Resource specification
