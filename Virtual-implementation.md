@@ -21,9 +21,6 @@
 
 
 
-
-
-
 # 3D modelling of the parts
 
 ### Chassis
@@ -52,6 +49,11 @@
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/4059217e-c8ae-4bf9-9bc2-894af408f2ad)
 
 
+### Camera case
+
+
+
+
 ### Assembly
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/1e3a7f2c-79f8-46dd-9937-97d6b80fc40a)
@@ -69,6 +71,8 @@
 
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/84c35a26-a228-4f76-83ef-222e4349b540)
+
+
 
 
 
