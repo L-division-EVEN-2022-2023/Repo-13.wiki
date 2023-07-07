@@ -1,4 +1,4 @@
-|Consumables| Specifications as per BOM                            | Qty | Total               | Unit embodied energy | Total embodied energy |
+|Consumables| Specifications as per BOM                            | Quantity | Total               | Unit embodied energy | Total embodied energy |
 |-----------|------------------------------------------------------|-----|---------------------|----------------------|-----------------------|
 
 |           |Length(m)|width(m)|Thickness(m)|Volume(m^3)|Weight(kg)|     |Volume(m^)|Weight(kg)| MJ/m^3|MJ/kg         | MJ                    | 
