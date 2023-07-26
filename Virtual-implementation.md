@@ -1,29 +1,26 @@
-#  2D modelling of the parts
-### Chassis
+### 2D sketches of all parts 
+**Chassis**
 
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/8cfa05f4-eab4-42f9-9cdd-e152e7cc7d2b)
 
 
-### Servo motor case
+**Servo motor case**
 
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/07a33b66-528f-44c0-a075-aeab7a10fb0e)
 
 
 
-
-
-### Wheels
+**Wheels**
 
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/131011401/fadf9cdd-2447-4adc-9216-5420d00c9f26)
 
 
+### 6.2 3D Modeling
 
-# 3D modelling of the parts
-
-### Chassis
+**Chassis**
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/29ededcc-24ed-43aa-b013-bae98f401930)
 
@@ -31,17 +28,17 @@
 
 
 
-### Belt drive
+**Belt drive**
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/3ef13ba0-c2af-439d-b343-8486ea33985c)
 
 
-### Servo motor case
+**Servo motor case**
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/21af8b02-9b7a-4a08-ad17-fff1e1866e84)
 
 
-### Wheels
+**Wheels**
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/205d5fe1-988c-4ac5-ae12-25b326d94d09)
 
@@ -49,7 +46,7 @@
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/4059217e-c8ae-4bf9-9bc2-894af408f2ad)
 
 
-### Camera case
+**Camera case**
 
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/2a747f16-0c64-4624-8a2d-fec73358cde8)
@@ -62,7 +59,7 @@
 
 
 
-### Assembly
+**Assembly**
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/1e3a7f2c-79f8-46dd-9937-97d6b80fc40a)
 
@@ -82,50 +79,15 @@
 
 
 
+### 6.3 Circuit Diagram
 
-
-
-
-# Flow Chart
-## Complete system flowchart
-
-![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/5c16e5d6-8169-4933-a39c-0d7db7ccb104)
-
-
-
-## Subsystem-wise flowchart
-### Moving unit
-
-
-![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/559f8c79-e807-4d8e-aa60-b03e7a24f03e)
-
-
-### Capturing unit
-
-
-![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/0c818802-dea8-4bbf-ad53-63e7a6309ff0)
-
-
-### Transmitting unit
-
-
-
-![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/93da5533-8941-46a0-9240-ad29aa351247)
-
-
-
-
-
-
-# Circuit Diagram
-
-### Transmitting unit
+**Transmitting unit**
 
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/64197484-fbf5-4c61-a949-e210874f90d3)
 
 
-### Sensing unit
+**Sensing unit**
 
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/daf85d32-6a5e-4714-a87f-c5cbdd0d0778)
@@ -133,19 +95,19 @@
 
 
 
-### Moving unit
+**Moving unit**
 
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/748f9489-30ef-48a3-b5ef-80fdc0862054)
 
 
-### Capturing unit
+**Capturing unit**
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/f19b1ae7-cb25-416e-bf05-4faba6fcfeb1)
 
 
 
-### Overall circuit
+**Overall circuit**
 
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/7a88804d-d0cb-4a57-b861-ae6039dfaa42)
@@ -153,10 +115,41 @@
 
 
 
+### 6.4 Flow Chart
 
 
 
-# Bill Of Materials
+
+**Subsystem-wise flowchart**
+**Moving unit**
+
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/559f8c79-e807-4d8e-aa60-b03e7a24f03e)
+
+
+**Capturing unit**
+
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/0c818802-dea8-4bbf-ad53-63e7a6309ff0)
+
+
+**Transmitting unit**
+
+
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/93da5533-8941-46a0-9240-ad29aa351247)
+
+
+**Complete system flowchart**
+
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/5c16e5d6-8169-4933-a39c-0d7db7ccb104)
+
+
+
+
+
+
+### 6.5 Bills Of Materials
 |Sl.no| Part name| Name of the consumable| Specification |Qty |Fabrication process if needed|
 |-----|---------|-----------------------|-------------|---|-----------------------------|
 |1.|DC motor| off the shelf(OTS)component|100 rpm|4|-|
@@ -180,10 +173,11 @@
 |19.|Camera case| Foam sheet | - |1|Laser cutting| 
 
 
-# Resource specification
+### 6.6 Mechanism and Resource specification
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/afe49c67-e4b7-4008-bb6d-73b86818b47f)
 
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-13/assets/131011401/5fc8142b-26f4-4a1d-a444-984102b045ac)
 
+### 6.7 3D model
